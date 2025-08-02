@@ -18,6 +18,9 @@ static void cleanup_space(struct strbuf *sb)
 			strbuf_remove(sb, pos + 1, cnt);
 		}
 	}
+	// 添加打印
+	printf("cleanup_space: %s\n", sb->buf);
+	printf("cleanup_space: %s\n", sb->buf);
 }
 
 static void get_sane_name(struct strbuf *out, struct strbuf *name, struct strbuf *email)

@@ -24,6 +24,10 @@ struct mailmap_entry {
 
 	/* name and email for the complex mail and name matching case */
 	struct string_list namemap;
+
+
+	// 添加打印hello
+
 };
 
 static void free_mailmap_info(void *p, const char *s UNUSED)
